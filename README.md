@@ -1,7 +1,5 @@
 ﻿# Code Memory Agent
-
 # Unified AI Project Memory – Usage Instructions
-
 This file explains **how to use the Unified AI Project Memory system**.  
 No technical or coding knowledge is required.
 
@@ -19,26 +17,23 @@ This system makes AI tools:
 
 It works by forcing the AI to use **one fixed memory location**.
 
----
-
 ## Step 1: Required folder structure
 
 Inside your project folder, the following must exist:
 
 .project/
-├── PROJECT_STATE.md
-├── TASKS.md
-├── ARCHITECTURE.md
-└── DECISIONS.md
 
-yaml
-Copy code
+├── PROJECT_STATE.md
+
+├── TASKS.md
+
+├── ARCHITECTURE.md
+
+└── DECISIONS.md
 
 If any file is missing, create it.
 
 Do not rename these files.
-
----
 
 ## Step 2: Add simple starting content
 
@@ -52,8 +47,6 @@ Write:
 
 Simple sentences are enough.
 
----
-
 ### TASKS.md
 Write:
 - Tasks that need to be done
@@ -63,8 +56,6 @@ Example:
 - Analyze project
 - Finish remaining work
 
----
-
 ### ARCHITECTURE.md
 Write:
 - Main parts of the project (website, app, backend, database)
@@ -72,14 +63,10 @@ Write:
 
 The AI will help fill this later.
 
----
-
 ### DECISIONS.md
 Write:
 - Important choices already made
 - Leave empty if none
-
----
 
 ## Step 3: Set AI behavior rules (one time)
 
@@ -103,12 +90,7 @@ Only update files inside .project when something important changes.
 
 If information already exists, update it instead of creating new files.
 
-yaml
-Copy code
-
 You only need to do this once per AI tool.
-
----
 
 ## Step 4: Start every new chat correctly
 
@@ -116,12 +98,7 @@ Whenever you open a new AI chat, your first message must be:
 
 Read the .project folder and tell me what you understand about this project.
 
-yaml
-Copy code
-
 If the AI summarizes the project correctly, the system is working.
-
----
 
 ## Step 5: Normal usage
 
@@ -134,8 +111,6 @@ Examples:
 - “Update the task list when done”
 
 No technical language is required.
-
----
 
 ## Step 6: Handle mistakes immediately
 
@@ -150,12 +125,7 @@ Do the following:
 
 Stop. Use only the .project files.
 
-yaml
-Copy code
-
 Then continue.
-
----
 
 ## Step 7: Switching tools, models, or computers
 
@@ -171,12 +141,7 @@ Repeat only this step:
 
 Read the .project folder and tell me what you understand about this project.
 
-yaml
-Copy code
-
 Nothing else is required.
-
----
 
 ## Important rules to remember
 
@@ -184,8 +149,6 @@ Nothing else is required.
 - Do not allow duplicate memory files
 - Always start new chats with the rehydration message
 - If it is not written in `.project`, it does not exist
-
----
 
 ## Final reminder
 
